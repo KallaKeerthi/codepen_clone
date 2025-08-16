@@ -1,0 +1,43 @@
+.top{
+  background-color: rgba(0, 0, 0, 0.733);
+}
+
+.both{
+  display: flex;
+  height: 50vh;
+}
+
+.editor-container{
+  padding: 1em;
+  display: flex;
+  flex-grow: 1;
+  flex-basis: 0;
+  flex-direction: column;
+}
+
+
+.editor-title{
+  background-color: black;
+  color: white;
+  padding: 10px;
+  font-size: larger;
+  display: flex;
+  justify-content: space-between;
+}
+
+.code-editor{
+  flex-grow: 1;
+  overflow: hidden;
+}
+
+.editor-container.collapsed{
+  flex-grow: 0;
+}
+
+.editor-container.collapsed .cm-scroller{
+  position: absolute;
+}
+
+.editor-container.collapsed .editor-title button{
+  margin-left: 1em ; 
+}
